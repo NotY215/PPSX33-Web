@@ -412,3 +412,15 @@ input::placeholder{color:#71869e}
 .console-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px}.console-metrics>div{padding:10px;border-radius:10px;background:rgba(75,145,210,.07)}.console-metrics b{display:block;margin-top:6px;color:#e5f5ff;font-size:.8rem}.console-footer{font-size:.58rem}.console-footer .art-line{flex:1;height:1px;background:linear-gradient(90deg,rgba(57,199,255,.7),transparent)}.console-glow{position:absolute;inset:auto 12% -25px;height:40px;z-index:-1;background:#168cff;filter:blur(45px);opacity:.22}
 @media(max-width:800px){.ppsx-home-hero{min-height:auto}.home-console{max-width:620px;margin:auto;width:100%}}@media(max-width:480px){.console-flow{gap:4px}.console-node{padding:10px 4px}.console-node small,.console-node span{font-size:.5rem}.console-metrics{gap:6px}.console-metrics>div{padding:8px 6px}}
 @media(prefers-reduced-motion:reduce){.reveal,.home-console,.runtime-track i,.ppsx-home-hero:before{animation:none!important;transition:none!important;transform:none!important;filter:none!important}.reveal{opacity:1}}
+
+
+/* Temporary Christmas / New Year celebration theme (expires 2 Jan 2027, 00:00 IST). */
+body.holiday-party-theme::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(ellipse at 8% 5%,rgba(255,190,92,.11),transparent 28%),radial-gradient(ellipse at 92% 8%,rgba(255,91,142,.09),transparent 27%),radial-gradient(ellipse at 50% 100%,rgba(93,220,255,.075),transparent 35%);animation:holiday-ambient 9s ease-in-out infinite alternate}
+body.holiday-party-theme .site-header{border-bottom-color:rgba(255,205,120,.3);box-shadow:0 5px 30px rgba(255,170,75,.07)}
+body.holiday-party-theme .button.primary{background:linear-gradient(120deg,#f6bd65,#e9788c 55%,#8b7bff);box-shadow:0 7px 28px rgba(238,150,111,.2)}
+body.holiday-party-theme .eyebrow,body.holiday-party-theme .status-pill{border-color:rgba(255,205,120,.3)}
+body.holiday-party-theme .live-dot{background:#ffd166;box-shadow:0 0 14px #ffd166}
+body.holiday-party-theme .feature-card,body.holiday-party-theme .console-screen{border-color:rgba(255,205,120,.17)}
+body.holiday-party-theme .site-footer{border-top-color:rgba(255,205,120,.2)}
+@keyframes holiday-ambient{from{opacity:.65}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){body.holiday-party-theme::before{animation:none}}
